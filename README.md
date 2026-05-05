@@ -5,7 +5,7 @@
 
 ---
 
-##  Gambaran Aplikasi
+## Gambaran Aplikasi
 
 Aplikasi ini dibuat untuk membantu pengelolaan data kategori buku secara sederhana.
 Pengguna dapat menambahkan, melihat, mengubah, dan menghapus data kategori melalui antarmuka berbasis web.
@@ -84,7 +84,7 @@ Buka file:
 config/database.php
 ```
 
-Isi konfigurasi:
+Isi:
 
 ```php
 define('DB_HOST', 'localhost');
