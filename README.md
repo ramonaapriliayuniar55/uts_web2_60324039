@@ -46,4 +46,4 @@ UTS-60324003/
 ### Link Repository
 Link repository menggunakan Git:
 ```bash
-git clone https://github.com/username/UTS-60324003.git
+ git clone https://github.com/ramonaapriliayuniar55/uts_web2_60324039.git
