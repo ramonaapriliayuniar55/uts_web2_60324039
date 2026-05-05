@@ -1,29 +1,29 @@
 # Sistem Pengelolaan Kategori Buku
 
-* **Nama:** Ramona Aprilia Yuniar
-* **NIM:** 60324039
+**Nama:** Ramona Aprilia Yuniar
+**NIM:** 60324039
 
 ---
 
-## Gambaran Aplikasi
+##  Gambaran Aplikasi
 
 Aplikasi ini dibuat untuk membantu pengelolaan data kategori buku secara sederhana.
 Pengguna dapat menambahkan, melihat, mengubah, dan menghapus data kategori melalui antarmuka berbasis web.
 
-Aplikasi dikembangkan menggunakan:
+### Teknologi yang digunakan:
 
 * PHP (Native)
 * MySQL
-* Bootstrap (untuk tampilan)
+* Bootstrap
 
-Fitur yang tersedia:
+### Fitur:
 
 * Menampilkan daftar kategori
-* Menambahkan data kategori baru
-* Mengedit data kategori
-* Menghapus data kategori
-* Validasi input pada form
-* Keamanan query menggunakan prepared statement
+* Menambahkan kategori baru
+* Mengedit kategori
+* Menghapus kategori
+* Validasi input form
+* Keamanan menggunakan prepared statement
 
 ---
 
@@ -31,30 +31,35 @@ Fitur yang tersedia:
 
 ### 1. Persiapan
 
-Pastikan perangkat sudah terpasang:
+Pastikan sudah terinstall:
 
 * XAMPP / Laragon
-* Web browser (Chrome/Edge)
+* Web Browser (Chrome / Edge)
 * PHP & MySQL
 
 ---
 
 ### 2. Menyimpan Project
 
-Letakkan folder project ke dalam direktori:
+Letakkan folder project ke:
 
-```C:\xampp\htdocs\uts_60324039
 ```
+C:\xampp\htdocs\uts_60324039
+```
+
+---
+
 ### 3. Membuat Database
 
-Buka phpMyAdmin melalui:
+Buka phpMyAdmin:
 
-```"http://localhost/phpmyadmin"
+```
+http://localhost/phpmyadmin
 ```
 
-Kemudian jalankan perintah SQL berikut:
+Jalankan SQL berikut:
 
-```sql id="r7x8bn"
+```sql
 CREATE DATABASE uts_perpustakaan_60324039;
 
 USE uts_perpustakaan_60324039;
@@ -71,16 +76,17 @@ CREATE TABLE kategori (
 
 ---
 
-### 4. Konfigurasi Koneksi Database
+### 4. Konfigurasi Database
 
 Buka file:
 
-```"config/database.php"
+```
+config/database.php
 ```
 
-Sesuaikan dengan konfigurasi MySQL di komputer:
+Isi konfigurasi:
 
-```php id="s8x9df"
+```php
 define('DB_HOST', 'localhost');
 define('DB_USER', 'root');
 define('DB_PASS', '');
@@ -91,9 +97,10 @@ define('DB_NAME', 'uts_perpustakaan_60324039');
 
 ### 5. Menjalankan Aplikasi
 
-Buka browser dan akses:
+Buka browser:
 
-```"http://localhost/uts_60324039/index.php"
+```
+http://localhost/uts_60324039/index.php
 ```
 
 ---
@@ -106,10 +113,10 @@ uts_60324039/
 ├── config/
 │   └── database.php
 │
-├── index.php      
-├── create.php     
-├── edit.php       
-├── delete.php    
+├── index.php
+├── create.php
+├── edit.php
+├── delete.php
 │
 └── README.md
 ```
@@ -118,7 +125,4 @@ uts_60324039/
 
 ## Repository GitHub
 
-link GitHub :
-
-```"https://github.com/username/uts-kategori-buku"
-```
+https://github.com/ramonaapriliayuniar55/uts_web2_60324039
