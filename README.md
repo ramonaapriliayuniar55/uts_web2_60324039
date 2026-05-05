@@ -1,7 +1,5 @@
 # Sistem Pengelolaan Kategori Buku
 
-## Identitas
-
 **Nama:** Ramona Aprilia Yuniar
 **NIM:** 60324039
 
@@ -130,6 +128,6 @@ uts_60324039/
 
 ---
 
-## 🔗 Repository GitHub
+## Repository GitHub
 
 https://github.com/ramonaapriliayuniar55/uts_web2_60324039
